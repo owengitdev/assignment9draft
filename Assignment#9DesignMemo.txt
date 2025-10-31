@@ -1,0 +1,18 @@
+Why is a graph the right structure to represent a social network?
+Graph is the right structure that easily represent a social network since it has the power to
+model real-world network and can easily capture any simpler data structures. The graph can help with
+mapping any various item (people, entities or others) to nodes and can transfer their relationship
+to edges in which includes a clear visual and mathematical model for any various connections.
+Graph is beneficial for ensuring the model are connected both directly and indirectly so it's
+easier to understand.
+
+Why wouldn’t a list or tree work as well for this?
+List or tree won't work well since it may not complex and non-hierarchical unlike graphs who do.
+In List, there are no relationships that modeled and the searching is mostly inefficient.
+In Tree, It can't handle many-to-many relationships since in a social network, it requires to have
+multiple connections and needs to be organized hierarchically. Social Network don't require a root
+which is why tree is not helpful.
+
+What performance or structural trade-offs did you notice when adding friends or printing the network?
+The performance that i've noticed when i was adding friends is that when i see how the graph works
+while testing it out, I see how graph works in managed the names from my friends and network.
